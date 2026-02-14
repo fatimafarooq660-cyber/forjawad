@@ -1,0 +1,315 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</p>
+<p class="p1">&lt;title&gt;For Jawad ❤️&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>:root{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--bg1:#fdf2f4;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--bg2:#f8e8ee;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--ink:#7a2e3a;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--ink2:#6b3b44;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--paper:#fff7f9;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--shadow: 0 18px 45px rgba(0,0,0,0.10);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>*{box-sizing:border-box}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>body{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:100vh;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:grid;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>place-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(135deg, var(--bg1), var(--bg2));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family:'Inter', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow:hidden;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* Subtle vignette */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>body::before{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content:"";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:fixed;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>inset:-20%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: radial-gradient(ellipse at center, rgba(122,46,58,0.08), transparent 55%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>pointer-events:none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.stage{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:min(560px, 92vw);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>perspective: 1200px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hint{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing:0.12em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform:uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(107,59,68,0.75);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom:14px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ENVELOPE */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.envelope{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:relative;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:340px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:22px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: var(--shadow);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform-style:preserve-3d;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.back{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>inset:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:22px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(255,255,255,0.55);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>backdrop-filter: blur(10px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(122,46,58,0.10);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* Envelope body */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.env-body{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>inset:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:22px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow:hidden;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.env-body::before{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* paper base */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content:"";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>inset:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(180deg, rgba(255,255,255,0.75), rgba(255,255,255,0.55));</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* Bottom pocket triangle */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.pocket{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>left:50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>bottom:-2px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform:translateX(-50%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:110%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:65%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(180deg, rgba(255,255,255,0.35), rgba(255,255,255,0.10));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>clip-path: polygon(0 100%, 50% 35%, 100% 100%, 100% 0, 0 0);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-top: 1px solid rgba(122,46,58,0.10);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* Side folds */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.fold-left, .fold-right{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>top:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:60%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(255,255,255,0.10);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(122,46,58,0.07);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.fold-left{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>left:-10%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>clip-path: polygon(0 0, 100% 50%, 0 100%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-right:none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.fold-right{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>right:-10%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>clip-path: polygon(100% 0, 0 50%, 100% 100%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-left:none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* Top flap (opens) */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.flap{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>inset:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:22px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform-origin: top center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform: rotateX(0deg);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: transform 900ms cubic-bezier(.2,.9,.2,1);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>z-index: 5;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>pointer-events:none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.flap::before{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content:"";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>inset:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(255,255,255,0.18);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(122,46,58,0.08);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-bottom:none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:22px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>clip-path: polygon(0 0, 100% 0, 50% 58%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>backdrop-filter: blur(6px);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* Wax seal button */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.seal{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>left:50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>top:55%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform: translate(-50%, -50%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:68px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:68px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:999px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(255,255,255,0.6);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.35), rgba(122,46,58,0.95));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: 0 10px 22px rgba(122,46,58,0.25);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:grid;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>place-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor:pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>z-index: 10;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: transform 220ms ease, box-shadow 220ms ease;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.seal:hover{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform: translate(-50%, -50%) scale(1.03);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: 0 14px 28px rgba(122,46,58,0.30);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.seal:active{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform: translate(-50%, -50%) scale(0.98);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.seal span{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family:'Playfair Display', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight:700;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(255,255,255,0.92);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing:0.02em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform: translateY(-1px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>user-select:none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* Letter (slides up) */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.letter{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>left:50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>top:52%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform: translate(-50%, -50%) translateY(40px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 86%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height: 78%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(255,247,249,0.88));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: 0 18px 50px rgba(0,0,0,0.10);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(122,46,58,0.10);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 26px 28px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: transform 900ms cubic-bezier(.2,.9,.2,1), opacity 700ms ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>z-index: 2;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.letter .to{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing:0.14em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform:uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(107,59,68,0.75);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom:12px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.letter h1{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family:'Playfair Display', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 34px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin: 6px 0 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height:1.15;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.letter p{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--ink2);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.6;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.letter .small{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top:14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 13px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity:0.85;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* Open state */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.open .flap{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform: rotateX(-165deg);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.open .letter{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity:1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform: translate(-50%, -50%) translateY(-28px);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.open .seal{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>pointer-events:none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform: translate(-50%, -50%) scale(0.9);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: opacity 250ms ease, transform 250ms ease;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* Mobile tweaks */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@media (max-width:420px){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.envelope{ height: 360px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.letter{ padding: 22px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.letter h1{ font-size: 30px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="stage"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="hint"&gt;a sealed note for Jawad&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="envelope" id="envelope"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="back"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="env-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="fold-left"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="fold-right"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pocket"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="flap" aria-hidden="true"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="seal" id="seal" aria-label="Open the letter"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span&gt;♥&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="letter" id="letter" role="article" aria-live="polite"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="to"&gt;for Jawad&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1&gt;Happy Valentine’s Day, Jawad ❤️&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;You make everything feel softer and brighter.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="small"&gt;P.S. I picked a song for you — it should open when you break the seal.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const envelope = document.getElementById("envelope");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const seal = document.getElementById("seal");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// NOTE:</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// I can't embed Laufey's "Valentine" as audio directly (copyright),</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// but opening Spotify on click is allowed.</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// If you want YouTube instead, replace the URL below.</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>const spotifyTrackUrl = "https://open.spotify.com/track/3hUxzQpSfdDqwM3ZTFQY0K";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>seal.addEventListener("click", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>envelope.classList.add("open");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Open the song in a new tab on user gesture</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.open(spotifyTrackUrl, "_blank", "noopener,noreferrer");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
